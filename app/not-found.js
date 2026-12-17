@@ -1,0 +1,1 @@
+export default function NotFound() { return <main className="lost"><h1>This path ends in the garden</h1><p>The page you wanted is not here.</p><a className="btn" href="/">Back to the resort</a></main>; }
